@@ -23,5 +23,5 @@ jobs:
           git config user.name  "botgov"
           git config user.email "help@get.gov"
           git add tribal-leaders.csv
-          git commit -m "Flat: latest data ($(date -u +%FT%TZ))" || exit 0
+          git commit -m "Updated tribal data ($(date -u +%FT%TZ))" || exit 0
           git push
